@@ -31,3 +31,6 @@
 ###### Dec. 28, 2026
 - I am here on Classes II already.
 - I am bothered why my commits are not reflecting on the heatmap in Github.
+
+###### Dec. 29, 2026
+- I have transferred the origin github from boymark44-work to the original although the upstream still held by my school email. 
