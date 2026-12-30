@@ -34,3 +34,6 @@
 
 ###### Dec. 29, 2026
 - I have transferred the origin github from boymark44-work to the original although the upstream still held by my school email. 
+
+###### Dec. 30, 2026
+- I just want to make the heatmap green. :)
