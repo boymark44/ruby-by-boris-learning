@@ -40,3 +40,7 @@
 
 ###### Dec. 31, 2026
 - Happy New Year and welcome 2027.
+
+###### Jan 1, 2026
+- Welcome 2027 and let's start the year with an end in mind.
+- To become a better at writing software and pursue Data Engineering.
