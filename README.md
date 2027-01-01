@@ -44,3 +44,5 @@
 ###### Jan 1, 2026
 - Welcome 2027 and let's start the year with an end in mind.
 - To become a better at writing software and pursue Data Engineering.
+- We continue our progress in Classes II where we were introduced to various ways in doing OOP in ruby such as learning what is an anti-pattern and how to make custom class methods.
+- We will continue later on learning an alternative syntax in making custom class methods
