@@ -35,7 +35,6 @@
 # book.price = -100
 # p book.price # 24.99
 
-
 class Product
   attr_accessor :name, :price
 
@@ -49,32 +48,33 @@ class Product
   end
 
   def price=(new_price)
-    unless new_price <= 0
+    if new_price >= 0
       @price = new_price
     end
   end
 
   private
 
-  # Extract the name length validation
   def valid_name?(new_name)
     new_name.length >= 3 && new_name.length <= 20
   end
 end
 
 book = Product.new("1984", 9.99)
-p book.name # => Should return "1984"
+puts "Default name: #{book.name}"
+puts "Default price: #{book.price}"
+puts "\n"
 
+# Test: Overwrite the name to "Harry Potter"
+# Test: Overwrite the name to "Ok", it should return "TBD"
 book.name = "Harry Potter"
-p book.name # => Should return "Harry Potter"
+puts "Updated name: #{book.name}"
+book.name = "Ok" # => Since the length is not within the specific range, therefore it should return "TBD"
+puts "Updated name: #{book.name}"
+puts "\n"
 
-book.name = "Ok"
-p book.name # => Should return "TBD"
-
-p book.price # => Should return 9.99
-
-book.price = 24.99 
-p book.price # => Should return 24.99
-
+# Test: Update the price to 24.99 and -100
+book.price = 24.99
+puts "Updated price: #{book.price}"
 book.price = -100
-p book.price # => The price should retain the latest value
+puts "Updated price: #{book.price}"
