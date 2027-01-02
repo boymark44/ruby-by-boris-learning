@@ -46,3 +46,12 @@
 - To become a better at writing software and pursue Data Engineering.
 - We continue our progress in Classes II where we were introduced to various ways in doing OOP in ruby such as learning what is an anti-pattern and how to make custom class methods.
 - We will continue later on learning an alternative syntax in making custom class methods
+
+###### Jan 2, 2026
+- We finished the entirety of Classes II.
+- We learned `private` methods. Methods than can only be accessed internally by a class.
+- The `protected` methods where an object of the same class can access the same method.
+- Class Variables and Class Methods where it allows us to store data inside of the class itself rather than instantiating an object. Then the class methods allows us to be flexible and customize the default values of our objects within the same class (e.g. Vehicle (car, truck)).
+- The `self` keyword pertains to the class.
+- We also learned Monkey Patching where ruby gave us the freedom to customize and extend functionalities of any existing classes. However, ruby caution us to use it wisely as it can also prevent any existing methods to function properly in case conflict may arose. Monkey Patching is not advisable unless you know what you are doing.
+- 
