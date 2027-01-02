@@ -17,7 +17,6 @@ end
 p "hello".count_vowels # => 2
 p "refrigerator".count_vowels # => 5
 
-
 class Array
   def sorted?
     self == self.sort
